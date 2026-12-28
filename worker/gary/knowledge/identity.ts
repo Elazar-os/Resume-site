@@ -23,7 +23,7 @@ export const IDENTITY_KNOWLEDGE = {
   },
   jewishLife: {
     important: true,
-    currentLearning: "full-time Kollel (previously morning Kollel and night seder at PTI)",
+    currentLearning: "full-time Halachah Kollel at PTI (Gemara, Rashi, Tosfos, Rif, Rabeinu Yonah, Rosh, Rashba, Ritva, Tur, Beis Yosef, Shulchan Aruch, Magen Avrohom, Mishna Berurah). He is the only unmarried guy in the Kollel.",
     shabbosLearning: "learns with a chavrusa on Shabbos day",
     values: ["connection to Hashem", "continued learning", "Jewish family", "warm Jewish home"],
   },
