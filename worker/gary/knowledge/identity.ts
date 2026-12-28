@@ -3,7 +3,7 @@ export const IDENTITY_KNOWLEDGE = {
   nickname: "Luzy",
   age: "approximately 23 in 2026",
   location: "New Jersey",
-  role: "General Manager at King of Delancey",
+  role: "in Kollel full time (formerly General Manager at King of Delancey)",
   restaurantExperience: "4+ years in restaurant operations",
   previousRoles: ["Shift Manager", "Lifeguard"],
   education: [
@@ -23,7 +23,7 @@ export const IDENTITY_KNOWLEDGE = {
   },
   jewishLife: {
     important: true,
-    currentLearning: "morning Kollel and Night Seder at PTI",
+    currentLearning: "full-time Kollel (previously morning Kollel and night seder at PTI)",
     shabbosLearning: "learns with a chavrusa on Shabbos day",
     values: ["connection to Hashem", "continued learning", "Jewish family", "warm Jewish home"],
   },
